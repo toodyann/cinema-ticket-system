@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="862" viewBox="0 0 1260 862" role="img" aria-labelledby="title desc">
+<title id="title">Діаграма варіантів використання</title><desc id="desc">Варіанти використання для відвідувача, покупця, адміністратора та платіжного провайдера</desc>
+<defs><marker id="open" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#3D5667" stroke-width="1.6"/></marker><marker id="generalization" markerWidth="18" markerHeight="17" refX="17" refY="8.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L17 8.5 L1 16 Z" fill="white" stroke="#3D5667" stroke-width="1.6"/></marker><marker id="composition" markerWidth="25" markerHeight="15" refX="1" refY="7.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 7.5 L12 1 L23 7.5 L12 14 Z" fill="#3D5667" stroke="#3D5667" stroke-width="1.6"/></marker><marker id="aggregation" markerWidth="25" markerHeight="15" refX="1" refY="7.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 7.5 L12 1 L23 7.5 L12 14 Z" fill="white" stroke="#3D5667" stroke-width="1.6"/></marker></defs>
+<rect width="1260" height="862" fill="white"/>
+<text x="630" y="39" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="29" font-weight="700" text-anchor="middle">Діаграма варіантів використання</text>
+<rect x="191" y="61" width="883" height="754" rx="7" fill="#FFFFFF" stroke="#3D5667" stroke-width="1.6"/>
+<text x="213" y="93" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="20" font-weight="700" text-anchor="start">Система продажу квитків до кінотеатру</text>
+<polyline points="102,178 230,124" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="102,178 230,185" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="102,178 230,246" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="102,419 230,365" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="102,419 230,426" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="102,419 230,487" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="102,674 230,620" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="102,674 230,681" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="102,674 230,742" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="1155,507 1030,365" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="1155,507 1030,514" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="1155,507 1030,682" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="70,419 31,419 31,178 70,178" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#generalization)"/>
+<polyline points="437,165 437,144" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#open)"/>
+<text x="473" y="158" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="14" font-weight="400" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="6" stroke-linejoin="round">«extend»</text>
+<polyline points="480,353 540,353 540,273 612,273" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#open)"/>
+<text x="566" y="326" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="14" font-weight="400" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="6" stroke-linejoin="round">«include»</text>
+<polyline points="500,365 760,365" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#open)"/>
+<text x="644" y="353" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="14" font-weight="400" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="6" stroke-linejoin="round">«include»</text>
+<polyline points="895,659 895,537" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#open)"/>
+<text x="903" y="590" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="14" font-weight="400" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="6" stroke-linejoin="round">«extend»</text>
+<text x="903" y="611" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="11" font-weight="400" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="6" stroke-linejoin="round">Оплата після спливу строку</text>
+<ellipse cx="365" cy="124" rx="135" ry="23" fill="#EAF1F5" stroke="#3D5667" stroke-width="1.6"/>
+<text x="365" y="130" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="17" font-weight="400" text-anchor="middle">Переглянути розклад</text>
+<ellipse cx="365" cy="185" rx="135" ry="23" fill="#EAF1F5" stroke="#3D5667" stroke-width="1.6"/>
+<text x="365" y="191" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="17" font-weight="400" text-anchor="middle">Знайти фільм</text>
+<ellipse cx="365" cy="246" rx="135" ry="23" fill="#EAF1F5" stroke="#3D5667" stroke-width="1.6"/>
+<text x="365" y="252" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="17" font-weight="400" text-anchor="middle">Відкрити картку фільму</text>
+<ellipse cx="365" cy="365" rx="135" ry="23" fill="#EAF1F5" stroke="#3D5667" stroke-width="1.6"/>
+<text x="365" y="371" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="17" font-weight="400" text-anchor="middle">Купити квиток</text>
+<ellipse cx="365" cy="426" rx="135" ry="23" fill="#EAF1F5" stroke="#3D5667" stroke-width="1.6"/>
+<text x="365" y="432" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="17" font-weight="400" text-anchor="middle">Переглянути замовлення</text>
+<ellipse cx="365" cy="487" rx="135" ry="23" fill="#EAF1F5" stroke="#3D5667" stroke-width="1.6"/>
+<text x="365" y="493" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="17" font-weight="400" text-anchor="middle">Завантажити квиток</text>
+<ellipse cx="365" cy="620" rx="135" ry="23" fill="#EAF1F5" stroke="#3D5667" stroke-width="1.6"/>
+<text x="365" y="626" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="17" font-weight="400" text-anchor="middle">Керувати афішею</text>
+<ellipse cx="365" cy="681" rx="135" ry="23" fill="#EAF1F5" stroke="#3D5667" stroke-width="1.6"/>
+<text x="365" y="687" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="17" font-weight="400" text-anchor="middle">Запланувати сеанс</text>
+<ellipse cx="365" cy="742" rx="135" ry="23" fill="#EAF1F5" stroke="#3D5667" stroke-width="1.6"/>
+<text x="365" y="748" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="17" font-weight="400" text-anchor="middle">Отримати звіт про продажі</text>
+<ellipse cx="713" cy="273" rx="101" ry="23" fill="#EAF1F5" stroke="#3D5667" stroke-width="1.6"/>
+<text x="713" y="279" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="17" font-weight="400" text-anchor="middle">Вибрати місця</text>
+<ellipse cx="895" cy="365" rx="135" ry="23" fill="#EAF1F5" stroke="#3D5667" stroke-width="1.6"/>
+<text x="895" y="371" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="17" font-weight="400" text-anchor="middle">Розпочати оплату</text>
+<ellipse cx="895" cy="514" rx="135" ry="23" fill="#EAF1F5" stroke="#3D5667" stroke-width="1.6"/>
+<text x="895" y="520" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="17" font-weight="400" text-anchor="middle">Опрацювати платіжну подію</text>
+<ellipse cx="895" cy="682" rx="135" ry="23" fill="#EAF1F5" stroke="#3D5667" stroke-width="1.6"/>
+<text x="895" y="688" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="17" font-weight="400" text-anchor="middle">Повернути кошти</text>
+<circle cx="86" cy="159" r="9" fill="white" stroke="#183040" stroke-width="2"/>
+<polyline points="86,168 86,197" fill="none" stroke="#3D5667" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="70,178 102,178" fill="none" stroke="#3D5667" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="71,214 86,197 101,214" fill="none" stroke="#3D5667" stroke-width="2" stroke-linejoin="round"/>
+<text x="86" y="239" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="17" font-weight="700" text-anchor="middle">Відвідувач</text>
+<circle cx="86" cy="400" r="9" fill="white" stroke="#183040" stroke-width="2"/>
+<polyline points="86,409 86,438" fill="none" stroke="#3D5667" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="70,419 102,419" fill="none" stroke="#3D5667" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="71,455 86,438 101,455" fill="none" stroke="#3D5667" stroke-width="2" stroke-linejoin="round"/>
+<text x="86" y="480" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="17" font-weight="700" text-anchor="middle">Покупець</text>
+<circle cx="86" cy="655" r="9" fill="white" stroke="#183040" stroke-width="2"/>
+<polyline points="86,664 86,693" fill="none" stroke="#3D5667" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="70,674 102,674" fill="none" stroke="#3D5667" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="71,710 86,693 101,710" fill="none" stroke="#3D5667" stroke-width="2" stroke-linejoin="round"/>
+<text x="86" y="735" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="17" font-weight="700" text-anchor="middle">Адміністратор</text>
+<circle cx="1171" cy="488" r="9" fill="white" stroke="#183040" stroke-width="2"/>
+<polyline points="1171,497 1171,526" fill="none" stroke="#3D5667" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1155,507 1187,507" fill="none" stroke="#3D5667" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1156,543 1171,526 1186,543" fill="none" stroke="#3D5667" stroke-width="2" stroke-linejoin="round"/>
+<text x="1171" y="568" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="17" font-weight="700" text-anchor="middle">Платіжний</text>
+<text x="1171" y="588" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="17" font-weight="700" text-anchor="middle">провайдер</text>
+<text x="1171" y="605" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="14" font-weight="400" text-anchor="middle">«external»</text>
+</svg>
