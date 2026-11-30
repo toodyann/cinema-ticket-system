@@ -2,34 +2,32 @@
 
 [![PHP CI Application](https://github.com/toodyann/cinema-ticket-system/actions/workflows/php-ci.yml/badge.svg)](https://github.com/toodyann/cinema-ticket-system/actions/workflows/php-ci.yml)
 
-Навчальний PHP-проєкт електронної системи продажу квитків до кінотеатру.
+Навчальний Laravel-застосунок з афішею кінотеатру та бронюванням місць. Каталог і бронювання мають спільні сервіси для Web та API. Web використовує сесію, а API версії 1 — токени Laravel Sanctum. Після підтвердження бронювання застосунок ставить надсилання листа в чергу.
 
-Проєкт розробляється для практичного вивчення PHP, проєктування веб-систем, модульного тестування та налаштування CI/CD за допомогою GitHub Actions.
+## Локальний запуск
 
-## Функціонал
+Потрібні PHP 8.2 або новіший, Composer і розширення PDO SQLite.
 
-- базовий сервіс арифметичних операцій;
-- модульні тести на PHPUnit;
-- автоматична перевірка форматування за допомогою Laravel Pint;
-- CI-пайплайн для перевірки кожного Pull Request у гілку `main`;
-- безпечне використання секретів GitHub Actions.
-
-## Запуск тестів
-
-Встановіть залежності:
-
-```bash
+```sh
 composer install
+cp .env.example .env
+touch database/database.sqlite
+php artisan key:generate
+php artisan migrate --seed
+php artisan serve
 ```
 
-Запустіть модульні тести:
+Афіша доступна за адресою `http://127.0.0.1:8000/movies`. Початкові дані лише для `APP_ENV=local` містять обліковий запис `viewer@example.test` із паролем `local-demo-only`. Локальний поштовий драйвер записує листи до журналу.
 
-```bash
-./vendor/bin/phpunit tests/Unit
+## Черга і перевірки
+
+```sh
+php artisan queue:work --queue=notifications
+php artisan test
+vendor/bin/pint --test
+php artisan route:list --except-vendor -v
+php artisan route:cache
+php artisan route:clear
 ```
 
-Перевірте форматування коду:
-
-```bash
-./vendor/bin/pint --test
-```
+У локальному середовищі з `APP_DEBUG=true` девзалежність формує UML-діаграму за адресою `/uml`. У виробничому середовищі провайдер документації не реєструється. Перед кешуванням на сервері встановіть `APP_ENV=production` і `APP_DEBUG=false`.
