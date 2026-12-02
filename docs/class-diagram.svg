@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="1432" viewBox="0 0 1520 1432" role="img" aria-labelledby="title desc">
+<title id="title">Діаграма класів</title><desc id="desc">Одинадцять класів з атрибутами, методами і зв’язками для системи продажу квитків до кінотеатру</desc>
+<defs><marker id="open" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#3D5667" stroke-width="1.6"/></marker><marker id="generalization" markerWidth="18" markerHeight="17" refX="17" refY="8.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L17 8.5 L1 16 Z" fill="white" stroke="#3D5667" stroke-width="1.6"/></marker><marker id="composition" markerWidth="25" markerHeight="15" refX="1" refY="7.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 7.5 L12 1 L23 7.5 L12 14 Z" fill="#3D5667" stroke="#3D5667" stroke-width="1.6"/></marker><marker id="aggregation" markerWidth="25" markerHeight="15" refX="1" refY="7.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 7.5 L12 1 L23 7.5 L12 14 Z" fill="white" stroke="#3D5667" stroke-width="1.6"/></marker></defs>
+<rect width="1520" height="1432" fill="white"/>
+<text x="760" y="41" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="31" font-weight="700" text-anchor="middle">Діаграма класів</text>
+<text x="760" y="66" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="17" font-weight="400" text-anchor="middle">Електронна система продажу квитків до кінотеатру</text>
+<polyline points="443,110 568,110" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#generalization)"/>
+<polyline points="1081,110 956,110" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#generalization)"/>
+<polyline points="248,352 248,409" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#open)"/>
+<polyline points="1234,352 1234,384 807,384 807,409" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#open)"/>
+<polyline points="1469,336 1496,336 1496,858 1469,858" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#open)"/>
+<polyline points="443,521 568,521" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="455" y="511" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="14" font-weight="700" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="525" y="511" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="14" font-weight="700" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="6" stroke-linejoin="round">0..*</text>
+<polyline points="443,753 484,753 484,646 568,646" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round" marker-start="url(#aggregation)"/>
+<text x="466" y="735" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="14" font-weight="700" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="525" y="637" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="14" font-weight="700" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="6" stroke-linejoin="round">0..*</text>
+<polyline points="762,672 762,729" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="774" y="689" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="14" font-weight="700" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="775" y="721" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="14" font-weight="700" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="6" stroke-linejoin="round">0..*</text>
+<polyline points="1081,854 956,854" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round" marker-start="url(#composition)"/>
+<text x="1040" y="844" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="14" font-weight="700" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="966" y="844" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="14" font-weight="700" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="6" stroke-linejoin="round">1..*</text>
+<polyline points="1274,672 1274,729" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="1286" y="690" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="14" font-weight="700" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="1286" y="721" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="14" font-weight="700" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="6" stroke-linejoin="round">0..*</text>
+<polyline points="249,992 249,1049" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round" marker-start="url(#composition)"/>
+<text x="263" y="1012" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="14" font-weight="700" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="263" y="1040" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="14" font-weight="700" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="6" stroke-linejoin="round">1..*</text>
+<polyline points="443,1106 517,1106 517,937 568,937" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="456" y="1097" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="14" font-weight="700" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="527" y="927" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="14" font-weight="700" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="6" stroke-linejoin="round">0..*</text>
+<polyline points="1274,992 1274,1049" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="1286" y="1011" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="14" font-weight="700" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="1286" y="1040" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="14" font-weight="700" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="6" stroke-linejoin="round">0..*</text>
+<rect x="55" y="89" width="388" height="263" rx="0" fill="#FFFFFF" stroke="#3D5667" stroke-width="1.6"/>
+<rect x="55" y="89" width="388" height="45" rx="0" fill="#EAF1F5" stroke="#3D5667" stroke-width="1.6"/>
+<text x="249.0" y="105" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="12" font-weight="400" text-anchor="middle">«controller»</text>
+<text x="249.0" y="124" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="19" font-weight="700" text-anchor="middle">CinemaAdminController</text>
+<text x="67" y="152" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− catalog: CatalogService</text>
+<text x="67" y="168" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− schedule: ScreeningService</text>
+<text x="67" y="184" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− sales: SalesReportService</text>
+<text x="67" y="200" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− timezone: string</text>
+<text x="67" y="216" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− exports: ReportExporter</text>
+<polyline points="55,257 443,257" fill="none" stroke="#3D5667" stroke-width="1" stroke-linejoin="round"/>
+<text x="67" y="275" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ saveMovie(data: MovieData): Response</text>
+<text x="67" y="291" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ saveScreening(data: SlotData): Response</text>
+<text x="67" y="307" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ publish(id: int): Response</text>
+<text x="67" y="323" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ salesReport(range: DateRange): View</text>
+<text x="67" y="339" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ exportSales(range: DateRange): File</text>
+<rect x="568" y="89" width="388" height="263" rx="0" fill="#FFFFFF" stroke="#3D5667" stroke-width="1.6"/>
+<rect x="568" y="89" width="388" height="45" rx="0" fill="#EAF1F5" stroke="#3D5667" stroke-width="1.6"/>
+<text x="762.0" y="105" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="12" font-weight="400" text-anchor="middle">«abstract controller»</text>
+<text x="762.0" y="124" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="19" font-weight="700" text-anchor="middle">CinemaController</text>
+<text x="580" y="152" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− gate: Gate</text>
+<text x="580" y="168" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− views: ViewFactory</text>
+<text x="580" y="184" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− logger: Logger</text>
+<text x="580" y="200" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− locale: string</text>
+<text x="580" y="216" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− middleware: array</text>
+<polyline points="568,257 956,257" fill="none" stroke="#3D5667" stroke-width="1" stroke-linejoin="round"/>
+<text x="580" y="275" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start"># authorize(action: string): void</text>
+<text x="580" y="291" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start"># render(name: string, data: array): View</text>
+<text x="580" y="307" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start"># redirectTo(route: string): Response</text>
+<text x="580" y="323" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start"># fail(message: string): Response</text>
+<text x="580" y="339" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start"># log(event: string, data: array): void</text>
+<rect x="1081" y="89" width="388" height="263" rx="0" fill="#FFFFFF" stroke="#3D5667" stroke-width="1.6"/>
+<rect x="1081" y="89" width="388" height="45" rx="0" fill="#EAF1F5" stroke="#3D5667" stroke-width="1.6"/>
+<text x="1275.0" y="105" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="12" font-weight="400" text-anchor="middle">«controller»</text>
+<text x="1275.0" y="124" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="19" font-weight="700" text-anchor="middle">BookingController</text>
+<text x="1093" y="152" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− booking: BookingService</text>
+<text x="1093" y="168" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− payments: PaymentService</text>
+<text x="1093" y="184" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− documents: TicketRenderer</text>
+<text x="1093" y="200" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− clock: Clock</text>
+<text x="1093" y="216" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− holdMinutes: int</text>
+<polyline points="1081,257 1469,257" fill="none" stroke="#3D5667" stroke-width="1" stroke-linejoin="round"/>
+<text x="1093" y="275" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ seatMap(screeningId: int): View</text>
+<text x="1093" y="291" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ reserve(data: SeatRequest): Response</text>
+<text x="1093" y="307" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ checkout(orderId: int): Response</text>
+<text x="1093" y="323" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ orders(userId: int): View</text>
+<text x="1093" y="339" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ download(ticketId: int): File</text>
+<rect x="55" y="409" width="388" height="263" rx="0" fill="#FFFFFF" stroke="#3D5667" stroke-width="1.6"/>
+<rect x="55" y="409" width="388" height="45" rx="0" fill="#EAF1F5" stroke="#3D5667" stroke-width="1.6"/>
+<text x="249.0" y="425" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="12" font-weight="400" text-anchor="middle">«model»</text>
+<text x="249.0" y="444" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="19" font-weight="700" text-anchor="middle">Movie</text>
+<text x="67" y="472" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− id: int</text>
+<text x="67" y="488" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− title: string</text>
+<text x="67" y="504" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− synopsis: string</text>
+<text x="67" y="520" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− durationMinutes: int</text>
+<text x="67" y="536" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− isPublished: bool</text>
+<polyline points="55,577 443,577" fill="none" stroke="#3D5667" stroke-width="1" stroke-linejoin="round"/>
+<text x="67" y="595" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ screenings(): HasMany</text>
+<text x="67" y="611" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ rename(title: string): void</text>
+<text x="67" y="627" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ describe(text: string): void</text>
+<text x="67" y="643" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ setDuration(minutes: int): void</text>
+<text x="67" y="659" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ publish(): void</text>
+<rect x="568" y="409" width="388" height="263" rx="0" fill="#FFFFFF" stroke="#3D5667" stroke-width="1.6"/>
+<rect x="568" y="409" width="388" height="45" rx="0" fill="#EAF1F5" stroke="#3D5667" stroke-width="1.6"/>
+<text x="762.0" y="425" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="12" font-weight="400" text-anchor="middle">«model»</text>
+<text x="762.0" y="444" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="19" font-weight="700" text-anchor="middle">Screening</text>
+<text x="580" y="472" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− id: int</text>
+<text x="580" y="488" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− movieId: int</text>
+<text x="580" y="504" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− hallId: int</text>
+<text x="580" y="520" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− startsAt: DateTime</text>
+<text x="580" y="536" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− endsAt: DateTime</text>
+<text x="580" y="552" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− priceCents: int</text>
+<text x="580" y="568" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− status: ScreeningStatus</text>
+<polyline points="568,577 956,577" fill="none" stroke="#3D5667" stroke-width="1" stroke-linejoin="round"/>
+<text x="580" y="595" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ movie(): BelongsTo</text>
+<text x="580" y="611" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ hall(): BelongsTo</text>
+<text x="580" y="627" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ tickets(): HasMany</text>
+<text x="580" y="643" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ availableSeats(): Collection</text>
+<text x="580" y="659" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ isBookable(at: DateTime): bool</text>
+<rect x="1081" y="409" width="388" height="263" rx="0" fill="#FFFFFF" stroke="#3D5667" stroke-width="1.6"/>
+<rect x="1081" y="409" width="388" height="45" rx="0" fill="#EAF1F5" stroke="#3D5667" stroke-width="1.6"/>
+<text x="1275.0" y="425" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="12" font-weight="400" text-anchor="middle">«model»</text>
+<text x="1275.0" y="444" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="19" font-weight="700" text-anchor="middle">User</text>
+<text x="1093" y="472" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− id: int</text>
+<text x="1093" y="488" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− name: string</text>
+<text x="1093" y="504" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− email: string</text>
+<text x="1093" y="520" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− passwordHash: string</text>
+<text x="1093" y="536" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− role: Role</text>
+<polyline points="1081,577 1469,577" fill="none" stroke="#3D5667" stroke-width="1" stroke-linejoin="round"/>
+<text x="1093" y="595" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ orders(): HasMany</text>
+<text x="1093" y="611" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ rename(name: string): void</text>
+<text x="1093" y="627" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ changeEmail(email: string): void</text>
+<text x="1093" y="643" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ isAdmin(): bool</text>
+<text x="1093" y="659" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ ownsOrder(order: Order): bool</text>
+<rect x="55" y="729" width="388" height="263" rx="0" fill="#FFFFFF" stroke="#3D5667" stroke-width="1.6"/>
+<rect x="55" y="729" width="388" height="45" rx="0" fill="#EAF1F5" stroke="#3D5667" stroke-width="1.6"/>
+<text x="249.0" y="745" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="12" font-weight="400" text-anchor="middle">«model»</text>
+<text x="249.0" y="764" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="19" font-weight="700" text-anchor="middle">Hall</text>
+<text x="67" y="792" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− id: int</text>
+<text x="67" y="808" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− name: string</text>
+<text x="67" y="824" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− cleaningMinutes: int</text>
+<text x="67" y="840" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− isActive: bool</text>
+<text x="67" y="856" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− displayOrder: int</text>
+<polyline points="55,897 443,897" fill="none" stroke="#3D5667" stroke-width="1" stroke-linejoin="round"/>
+<text x="67" y="915" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ seats(): HasMany</text>
+<text x="67" y="931" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ screenings(): HasMany</text>
+<text x="67" y="947" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ capacity(): int</text>
+<text x="67" y="963" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ canHost(slot: DateRange): bool</text>
+<text x="67" y="979" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ rename(name: string): void</text>
+<rect x="568" y="729" width="388" height="263" rx="0" fill="#FFFFFF" stroke="#3D5667" stroke-width="1.6"/>
+<rect x="568" y="729" width="388" height="45" rx="0" fill="#EAF1F5" stroke="#3D5667" stroke-width="1.6"/>
+<text x="762.0" y="745" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="12" font-weight="400" text-anchor="middle">«model»</text>
+<text x="762.0" y="764" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="19" font-weight="700" text-anchor="middle">Ticket</text>
+<text x="580" y="792" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− id: int</text>
+<text x="580" y="808" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− orderId: int</text>
+<text x="580" y="824" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− screeningId: int</text>
+<text x="580" y="840" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− seatId: int</text>
+<text x="580" y="856" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− priceCents: int</text>
+<text x="580" y="872" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− code: ?string</text>
+<text x="580" y="888" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− status: TicketStatus</text>
+<polyline points="568,897 956,897" fill="none" stroke="#3D5667" stroke-width="1" stroke-linejoin="round"/>
+<text x="580" y="915" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ order(): BelongsTo</text>
+<text x="580" y="931" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ screening(): BelongsTo</text>
+<text x="580" y="947" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ seat(): BelongsTo</text>
+<text x="580" y="963" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ issue(code: string): void</text>
+<text x="580" y="979" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ isIssued(): bool</text>
+<rect x="1081" y="729" width="388" height="263" rx="0" fill="#FFFFFF" stroke="#3D5667" stroke-width="1.6"/>
+<rect x="1081" y="729" width="388" height="45" rx="0" fill="#EAF1F5" stroke="#3D5667" stroke-width="1.6"/>
+<text x="1275.0" y="745" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="12" font-weight="400" text-anchor="middle">«model»</text>
+<text x="1275.0" y="764" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="19" font-weight="700" text-anchor="middle">Order</text>
+<text x="1093" y="792" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− id: int</text>
+<text x="1093" y="808" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− userId: int</text>
+<text x="1093" y="824" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− totalCents: int</text>
+<text x="1093" y="840" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− currency: string</text>
+<text x="1093" y="856" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− status: OrderStatus</text>
+<text x="1093" y="872" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− holdUntil: DateTime</text>
+<polyline points="1081,897 1469,897" fill="none" stroke="#3D5667" stroke-width="1" stroke-linejoin="round"/>
+<text x="1093" y="915" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ buyer(): BelongsTo</text>
+<text x="1093" y="931" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ tickets(): HasMany</text>
+<text x="1093" y="947" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ payments(): HasMany</text>
+<text x="1093" y="963" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ confirm(payment: Payment): void</text>
+<text x="1093" y="979" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ expire(at: DateTime): void</text>
+<rect x="55" y="1049" width="388" height="263" rx="0" fill="#FFFFFF" stroke="#3D5667" stroke-width="1.6"/>
+<rect x="55" y="1049" width="388" height="45" rx="0" fill="#EAF1F5" stroke="#3D5667" stroke-width="1.6"/>
+<text x="249.0" y="1065" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="12" font-weight="400" text-anchor="middle">«model»</text>
+<text x="249.0" y="1084" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="19" font-weight="700" text-anchor="middle">Seat</text>
+<text x="67" y="1112" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− id: int</text>
+<text x="67" y="1128" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− hallId: int</text>
+<text x="67" y="1144" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− rowLabel: string</text>
+<text x="67" y="1160" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− number: int</text>
+<text x="67" y="1176" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− isActive: bool</text>
+<polyline points="55,1217 443,1217" fill="none" stroke="#3D5667" stroke-width="1" stroke-linejoin="round"/>
+<text x="67" y="1235" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ hall(): BelongsTo</text>
+<text x="67" y="1251" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ tickets(): HasMany</text>
+<text x="67" y="1267" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ label(): string</text>
+<text x="67" y="1283" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ activate(): void</text>
+<text x="67" y="1299" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ deactivate(): void</text>
+<rect x="1081" y="1049" width="388" height="263" rx="0" fill="#FFFFFF" stroke="#3D5667" stroke-width="1.6"/>
+<rect x="1081" y="1049" width="388" height="45" rx="0" fill="#EAF1F5" stroke="#3D5667" stroke-width="1.6"/>
+<text x="1275.0" y="1065" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="12" font-weight="400" text-anchor="middle">«model»</text>
+<text x="1275.0" y="1084" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="19" font-weight="700" text-anchor="middle">Payment</text>
+<text x="1093" y="1112" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− id: int</text>
+<text x="1093" y="1128" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− orderId: int</text>
+<text x="1093" y="1144" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− providerRef: ?string</text>
+<text x="1093" y="1160" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− amountCents: int</text>
+<text x="1093" y="1176" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− currency: string</text>
+<text x="1093" y="1192" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− status: PaymentStatus</text>
+<text x="1093" y="1208" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">− refundRef: ?string</text>
+<polyline points="1081,1217 1469,1217" fill="none" stroke="#3D5667" stroke-width="1" stroke-linejoin="round"/>
+<text x="1093" y="1235" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ order(): BelongsTo</text>
+<text x="1093" y="1251" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ matches(event: PaymentEvent): bool</text>
+<text x="1093" y="1267" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ confirm(at: DateTime): void</text>
+<text x="1093" y="1283" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ reject(reason: string): void</text>
+<text x="1093" y="1299" font-family="DejaVu Sans Mono, Menlo, monospace" fill="#142631" font-size="14" font-weight="400" text-anchor="start">+ refund(ref: string): void</text>
+<polyline points="64,1357 108,1357" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="119" y="1362" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="16" font-weight="400" text-anchor="start">Асоціація</text>
+<polyline points="289,1357 333,1357" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round" marker-start="url(#aggregation)"/>
+<text x="345" y="1362" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="16" font-weight="400" text-anchor="start">Агрегація</text>
+<polyline points="519,1357 563,1357" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round" marker-start="url(#composition)"/>
+<text x="575" y="1362" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="16" font-weight="400" text-anchor="start">Композиція</text>
+<polyline points="789,1357 833,1357" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#generalization)"/>
+<text x="845" y="1362" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="16" font-weight="400" text-anchor="start">Наслідування</text>
+<polyline points="1092,1357 1136,1357" fill="none" stroke="#3D5667" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#open)"/>
+<text x="1148" y="1362" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="16" font-weight="400" text-anchor="start">Залежність</text>
+<text x="64" y="1394" font-family="DejaVu Sans, Arial, sans-serif" fill="#142631" font-size="16" font-weight="400" text-anchor="start">Скорочення типів відповідають моделям, сервісам і ролям компонентів Laravel.</text>
+</svg>
